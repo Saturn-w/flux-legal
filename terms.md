@@ -50,4 +50,4 @@ These terms are governed by the laws of France.
 
 ## Contact
 
-Questions: retif@pervilis.com
+Questions: ntoine.ia@gmail.com
